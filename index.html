@@ -4,16 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Andy Moran — software engineer turned CFP®</title>
+    <title>Andy Moran — software engineer turned CFP® professional</title>
     <meta
       name="description"
-      content="Andy Moran is a software engineer turned CERTIFIED FINANCIAL PLANNER™ running Ad Astra Financial Planning — flat-fee planning for people in tech navigating RSUs, options, tender offers and IPOs."
+      content="Andy Moran is a software engineer turned CERTIFIED FINANCIAL PLANNER® professional running Ad Astra Financial Planning — flat-fee planning for people in tech navigating RSUs, options, tender offers and IPOs."
     />
     <link rel="canonical" href="https://andymoran.io/" />
 
     <meta property="og:type" content="profile" />
     <meta property="og:url" content="https://andymoran.io/" />
-    <meta property="og:title" content="Andy Moran — software engineer turned CFP®" />
+    <meta property="og:title" content="Andy Moran — software engineer turned CFP® professional" />
     <meta
       property="og:description"
       content="Flat-fee financial planning for people in tech navigating RSUs, options, tender offers and IPOs."
@@ -84,7 +84,10 @@
         </button>
 
         <h1 class="name">andy moran<span class="cursor" aria-hidden="true">_</span></h1>
-        <p class="tagline">software engineer turned cfp®</p>
+        <!-- CFP Board requires the marks in capitals and followed by an
+             approved noun, so they stay cased even though the rest of the
+             page is lowercase. Don't "fix" this to match the styling. -->
+        <p class="tagline">software engineer turned <span class="marks">CFP®</span> professional</p>
       </header>
 
       <!--
@@ -92,11 +95,11 @@
         TODO(andy): rewrite in your own voice. This is the one place it lives.
       -->
       <p class="bio">
-        I'm a software engineer turned CERTIFIED FINANCIAL PLANNER™. After burning out at a
-        startup I planned my own career break, lived nomadically for four years, and came back
-        to help other people in tech do the same. Now I run Ad Astra Financial Planning —
-        flat-fee planning for people navigating RSUs, options, tender offers, IPOs, and the
-        question of what all of it is actually for.
+        I'm a software engineer turned <span class="marks">CERTIFIED FINANCIAL PLANNER®</span>
+        professional. After burning out at a startup I planned my own career break, lived
+        nomadically for four years, and came back to help other people in tech do the same.
+        Now I run Ad Astra Financial Planning — flat-fee planning for people navigating RSUs,
+        options, tender offers, IPOs, and the question of what all of it is actually for.
       </p>
 
       <div id="links"></div>
@@ -110,7 +113,19 @@
         </ul>
       </noscript>
 
-      <footer class="foot">made with nerd ❤</footer>
+      <footer class="foot">
+        <p class="foot__line">made with nerd ❤</p>
+        <!-- CFP Board certification marks attribution. TODO(andy): confirm this
+             is the current required wording before publishing. -->
+        <p class="legal">
+          Certified Financial Planner Board of Standards Center for Financial Planning, Inc.
+          owns and licenses the certification marks CFP®, CERTIFIED FINANCIAL PLANNER®, and
+          CFP® (with plaque design) in the United States to Certified Financial Planner Board
+          of Standards, Inc., which authorizes individuals who successfully complete the
+          organization's initial and ongoing certification requirements to use the
+          certification marks.
+        </p>
+      </footer>
     </main>
 
     <dialog class="dialog" id="photo-dialog" aria-label="Photo of Andy Moran">

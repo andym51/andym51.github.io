@@ -1,6 +1,7 @@
 # andymoran.io
 
-A link hub for [Andy Moran](https://andymoran.io) — software engineer turned CFP®.
+A link hub for [Andy Moran](https://andymoran.io) — software engineer turned
+CFP® professional.
 
 Static HTML, hand-written CSS, vanilla JavaScript. No framework, no build step,
 no third-party requests except the analytics tag. Served by GitHub Pages.
@@ -30,6 +31,20 @@ numbered automatically in the order they appear.
 
 **Icons** are inline SVG `<symbol>`s at the top of `index.html`. Add one there and
 reference it by `icon: 'name'` (the sprite ids are prefixed `i-`).
+
+## CFP Board certification marks
+
+The marks are governed by [CFP Board's marks guide](https://www.cfp.net/career-and-growth/market-yourself/how-to-use-the-cfp-marks)
+and the rules survive any redesign:
+
+- Always **capitals** — `CFP®`, `CERTIFIED FINANCIAL PLANNER®`. The site's
+  lowercase styling does not apply to them; they're wrapped in `.marks`.
+- Always an **adjective followed by an approved noun**: *certificant,
+  professional, practitioner, certification, mark, exam*. "a CFP®" is not
+  allowed; "a CFP® professional" is.
+- Registered `®`, not `™`.
+- Never in a domain name, URL or email address.
+- The ownership attribution in the page footer must stay.
 
 ## Structure
 

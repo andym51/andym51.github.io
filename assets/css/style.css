@@ -320,9 +320,24 @@ body {
   color: var(--muted);
 }
 
-.foot::before {
+.foot__line::before {
   content: '// ';
   color: var(--accent);
+}
+
+/* CFP Board certification marks attribution */
+.legal {
+  margin-top: 1.5rem;
+  max-width: var(--measure);
+  font-size: 0.86em;
+  line-height: 1.65;
+  color: #626a75;
+  text-wrap: pretty;
+}
+
+/* The marks must stay in capitals; keep any future text-transform off them. */
+.marks {
+  text-transform: none;
 }
 
 /* --- dialog ------------------------------------------------------- */
