@@ -47,12 +47,12 @@ const SECTIONS = [
         tag: 'course',
       },
       {
-        label: 'ipo guide for tech employees',
+        label: 'ipo guide for tech professionals',
         url: 'https://adastrafp.com/ipo-guide/',
         tag: 'guide',
       },
       {
-        label: 'alternative minimum tax calculator',
+        label: 'alternative minimum tax (amt) calculator',
         url: 'https://adastrafp.com/amt-calculator/',
         tag: 'calc',
       },
