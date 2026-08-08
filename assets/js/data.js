@@ -42,8 +42,8 @@ const SECTIONS = [
     links: [
       {
         label: 'maximize your equity and benefits in tech',
-        note: 'free video course on taro',
-        url: 'https://www.jointaro.com/course/tech-finance-guide-maximize-your-equity-and-benefits/',
+        note: 'free 2-hour video course',
+        url: 'https://adastrafp.com/equity-course/',
         tag: 'course',
       },
       {
