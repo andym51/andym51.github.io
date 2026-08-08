@@ -1,153 +1,127 @@
 <!DOCTYPE html>
-<!-- I love open source! Thanks John!! -->
-<!-- MIT License
-
-Copyright (c) 2021 John Emerson
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.-->
-
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Andy Moran — software engineer turned CFP®</title>
+    <meta
+      name="description"
+      content="Andy Moran is a software engineer turned CERTIFIED FINANCIAL PLANNER™ running Ad Astra Financial Planning — flat-fee planning for people in tech navigating RSUs, options, tender offers and IPOs."
+    />
+    <link rel="canonical" href="https://andymoran.io/" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:url" content="https://andymoran.io/" />
+    <meta property="og:title" content="Andy Moran — software engineer turned CFP®" />
+    <meta
+      property="og:description"
+      content="Flat-fee financial planning for people in tech navigating RSUs, options, tender offers and IPOs."
+    />
+    <meta property="og:image" content="https://andymoran.io/assets/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/img/andy.jpg" />
+
+    <link
+      rel="preload"
+      href="assets/fonts/jetbrains-mono-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-6LDV239BZD"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
+      function gtag() {
+        dataLayer.push(arguments);
+      }
       gtag('js', new Date());
-
       gtag('config', 'G-6LDV239BZD');
     </script>
-    <script>
-    /**
-    * Function that captures a click on an outbound link in Analytics.
-    * This function takes a valid URL string as an argument, and uses that URL string
-    * as the event label. Setting the transport method to 'beacon' lets the hit be sent
-    * using 'navigator.sendBeacon' in browser that support it.
-    */
-    var captureOutboundLink = function(url) {
-      gtag('event', 'click', {
-        'event_category': 'outbound',
-        'event_label': url,
-        'transport_type': 'beacon',
-        'event_callback': function(){document.location = url;}
-      });
-    }
-    </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Andy Moran | My Links</title>
-    <!-- Favicon -->
-    <link rel="icon" href="picture.jpeg" type="image/x-icon" />
-    <!-- Font Awesome icons -->
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.4.2/css/all.css">
-    <!-- Core theme CSS -->
-    <link rel="stylesheet" href="style.css">
   </head>
 
   <body>
-    <!-- Parallax Pixel Background Animation -->
-    <section class="animated-background">
-      <div id="stars1"></div>
-      <div id="stars2"></div>
-      <div id="stars3"></div>
-    </section>
-    <!-- End of Parallax Pixel Background Animation -->
+    <!-- icon sprite -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-arrow" viewBox="0 0 16 16">
+        <path
+          d="M4.5 11.5 11 5m0 0H5.6M11 5v5.4"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="i-linkedin" viewBox="0 0 16 16">
+        <path
+          d="M3.4 5.9H1.1V15h2.3V5.9ZM2.25 1A1.3 1.3 0 1 0 2.25 3.6 1.3 1.3 0 0 0 2.25 1ZM15 9.9c0-2.6-1.4-3.8-3.2-3.8-1.5 0-2.2.8-2.5 1.4V5.9H7v9.1h2.3v-5c0-1.2.6-1.9 1.6-1.9s1.5.7 1.5 1.9v5H15V9.9Z"
+        />
+      </symbol>
+      <symbol id="i-threads" viewBox="0 0 16 16">
+        <path
+          d="M11.3 7.5a4.6 4.6 0 0 0-.5-.2c-.1-1.8-1.1-2.9-2.7-2.9-1 0-1.9.4-2.4 1.2l.9.6c.4-.6.9-.7 1.5-.7.9 0 1.5.5 1.6 1.5a6.7 6.7 0 0 0-1.4-.1c-1.7 0-2.8.9-2.8 2.2 0 1.3 1.1 2 2.3 2 1.5 0 2.4-.9 2.7-2.1.4.3.7.7.8 1.3.2.9-.5 2.4-2.9 2.4-2.1 0-3.6-1.4-3.6-4.2 0-2.8 1.5-4.2 3.6-4.2 1.5 0 2.6.6 3.2 1.9l1-.5C11.8 3.8 10.3 3 8 3 5 3 3 5 3 8.5S5 14 8 14c2.9 0 4.4-1.8 4.1-3.6-.2-1.2-.9-2.1-1.9-2.6Zm-3.4 2.6c-.6 0-1.2-.3-1.2-.9 0-.7.7-1.1 1.7-1.1a5 5 0 0 1 1.2.2c-.2 1.2-.8 1.8-1.7 1.8Z"
+        />
+      </symbol>
+    </svg>
 
-    <a id="profilePicture" href="#popup">
-      <img src="picture.jpeg" alt="Profile Picture">
-    </a>
+    <main class="wrap">
+      <header class="head">
+        <button
+          type="button"
+          class="avatar-button"
+          id="avatar-button"
+          aria-label="View a larger photo of Andy Moran"
+        >
+          <img class="avatar" src="assets/img/andy.jpg" alt="Andy Moran" width="52" height="52" />
+        </button>
 
-    <div class="overlay" id="popup">
-      <div class="popup">
-        <div class="popup-photo">
-          <a href="picture.jpeg" target="_blank">
-            <img src="picture.jpeg" alt="Profile Picture">
-          </a>
-        </div>
-        <div class="popup-quote">
-            It's fun to click things, amirite?
-        </div>
-        <!--a class="popup-close" onclick="history.back()">&times;</a-->
-        <a class="popup-close" onclick="history.back()">&times;</a>
+        <h1 class="name">andy moran<span class="cursor" aria-hidden="true">_</span></h1>
+        <p class="tagline">software engineer turned cfp®</p>
+      </header>
+
+      <!--
+        Bio copy — drafted from corepln.com/andy-moran and adastrafp.com.
+        TODO(andy): rewrite in your own voice. This is the one place it lives.
+      -->
+      <p class="bio">
+        I'm a software engineer turned CERTIFIED FINANCIAL PLANNER™. After burning out at a
+        startup I planned my own career break, lived nomadically for four years, and came back
+        to help other people in tech do the same. Now I run Ad Astra Financial Planning —
+        flat-fee planning for people navigating RSUs, options, tender offers, IPOs, and the
+        question of what all of it is actually for.
+      </p>
+
+      <div id="links"></div>
+
+      <noscript>
+        <ul class="noscript-links">
+          <li><a href="https://adastrafp.com/?utm_source=andymoranio">Ad Astra Financial Planning</a></li>
+          <li><a href="https://www.corepln.com/andy-moran">Bio at Core Planning</a></li>
+          <li><a href="https://linkedin.com/in/andymoranio">LinkedIn</a></li>
+          <li><a href="mailto:andy@adastrafp.com">andy@adastrafp.com</a></li>
+        </ul>
+      </noscript>
+
+      <footer class="foot">made with nerd ❤</footer>
+    </main>
+
+    <dialog class="dialog" id="photo-dialog" aria-label="Photo of Andy Moran">
+      <div class="dialog__body">
+        <img class="dialog__photo" src="assets/img/andy.jpg" alt="Andy Moran" width="300" height="300" />
+        <p class="dialog__quote">It's fun to click things, amirite?</p>
+        <button type="button" class="dialog__close" data-close>close</button>
       </div>
-    </div>
+    </dialog>
 
-    <div id="userName">
-      @andymoranio<br>
-    </div>
-
-    <div id="links">
-      <a class="link" href="https://adastrafp.com?utm_source=andymoranio" target="_blank">
-        <i class="fa-solid fa-sack-dollar">&nbsp;</i>Ad Astra Financial Planning
-      </a>
-      <a class="link" href="https://www.corepln.com/andy-moran" target="_blank">
-        <i class="fa-solid fa-id-card">&nbsp;</i>Bio
-      </a>
-      <a class="link" href="https://www.jointaro.com/course/tech-finance-guide-maximize-your-equity-and-benefits/" target="_blank">
-        <i class="fa-solid fa-school">&nbsp;</i>Free Video Course: Maximize Your Equity and Benefits in Tech
-      </a>
-      <a class="link" href="https://adastrafp.com/ipo-guide/" target="_blank">
-        <i class="fa-solid fa-arrow-trend-up">&nbsp;</i>Free IPO Guide for Tech Employees
-      </a>
-      <a class="link" href="https://adastrafp.com/amt-calculator/" target="_blank">
-        <i class="fa-solid fa-calculator">&nbsp;</i>Free Alternative Minimum Tax Calculator
-      </a>
-      <a class="link" href="https://adastrafp.com/tax-tools/" target="_blank">
-        <i class="fa-solid fa-usd">&nbsp;</i>Free Guide: Five Tax Reduction Tools for Tech Employees
-      </a>
-      <!--a class="link" href="https://adastrafp.com/free-financial-triage" target="_blank">
-        <i class="fa-solid fa-microscope">&nbsp;</i>Free Financial Triage
-      </a-->
-      <!--a class="link" href="https://programmersknow.com?utm_source=andymoranio" target="_blank">
-        <i class="fa-solid fa-face-grin-squint">&nbsp;</i>Programmers Know
-      </a-->
-      <a class="link" href="https://linkedin.com/in/andymoranio" target="_blank">
-        <i class="fab fa-linkedin">&nbsp;</i>LinkedIn
-      </a>
-      <a class="link" href="https://www.threads.net/@andymoranio" target="_blank">
-        <i class="fa-brands fa-threads">&nbsp;</i>Threads
-      </a>
-      <!--a class="link" href="https://twitter.com/andymoranio" target="_blank">
-        <i class="fab fa-twitter">&nbsp;</i>Twitter
-      </a-->
-      <!--a class="link" href="https://instagram.com/andymoranio" target="_blank">
-        <i class="fab fa-instagram">&nbsp;</i>Instagram
-      </a-->
-      <!--a class="link" href="https://andythemoron.com?utm_source=andymoranio" target="_blank">
-        <i class="fa-solid fa-blog">&nbsp;</i>Programming Blog
-      </a-->
-      <!--a class="link" href="https://etherscan.io/address/0xa7172799efba853d23a889188c7acfb5bcb88376" target="_blank">
-        <i class="fab fa-ethereum">&nbsp;</i>andymoran.eth
-      </a-->
-      <a class="link" href="https://www.youtube.com/watch?v=ymg4qhgPFew" target="_blank">
-        <i class="fa-solid fa-microphone">&nbsp;</i>Hear Me Talk Van Camping on "Unexpected Hobbies of Financial Advisors"
-      </a>
-      <a class="link" href="https://www.youtube.com/watch?v=MtwFs_B3S6g" target="_blank">
-        <i class="fa-solid fa-microphone">&nbsp;</i>Hear Me Talk Professional and Personal on Core Planning's "Connect 4" Series
-      </a>
-      <a class="link" href="https://www.buzzsprout.com/2162344/14934984-redefining-success-crafting-a-life-of-financial-freedom-and-personal-growth-with-special-guest-andy-moran" target="_blank">
-        <i class="fa-solid fa-microphone">&nbsp;</i>Hear Me Talk Money and Mindset on "Generate a Life Well Lived"
-      </a>
-    </div>
-
-    <div id="footer">
-      Made with nerd ❤
-    </div>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
   </body>
 </html>
